@@ -100,6 +100,28 @@ input[type="range"]:focus::-moz-range-thumb{
 
 /*Other CSS*/
 
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1, h2 {
+  font-family: "Michroma", Arial, Helvetica, sans-serif;
+}
+
+p {
+  font-weight: bold;
+  font-family: "Michroma", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
 header {
     background-color: #0400ff;
     align-items: center;
@@ -145,12 +167,28 @@ header {
   align-items: center;
 }
 
+#title h1 {
+  font-size: 50px;
+}
+
 .box {
   margin-top: 40px;
   margin-bottom: 40px;
 }
 
 .skill-box {
-  padding-bottom: 50px;
-  padding-top: 50px;
+  border-radius: 40px;
+  margin: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+#bio {
+  word-spacing: 4px;
+}
+
+#about-div {
+  font-family: "Michroma", Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  text-align: center;
 }
